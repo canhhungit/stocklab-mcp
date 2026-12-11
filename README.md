@@ -48,6 +48,17 @@ flowchart LR
 }
 ```
 
+### Install as an AI Agent Skill (`SKILL.md`)
+
+Use StockLab's Vietnam market workflows, `T+2.5` VSDC rules, `GDKHQ` ex-dividend adjustments, and Smart Money research playbooks directly in **Claude Code, Cursor, Codex CLI, Gemini CLI, OpenClaw, and Antigravity**:
+
+```bash
+npx skills add canhhungit/stocklab-mcp
+```
+
+- Skill definition: [`skills/stocklab-vietnam-stocks/SKILL.md`](./skills/stocklab-vietnam-stocks/SKILL.md)
+- Reference docs: [`vietnam-market-microstructure.md`](./skills/stocklab-vietnam-stocks/references/vietnam-market-microstructure.md) · [`tools-catalog.md`](./skills/stocklab-vietnam-stocks/references/tools-catalog.md)
+
 ---
 
 ## Available Tools (29 Tools)
