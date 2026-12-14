@@ -1,6 +1,7 @@
 # StockLab MCP Server — Vietnam Stock Market & Paper Trading (29 Tools)
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/canhhungit/stocklab-mcp)
+[![Glama MCP Connector](https://img.shields.io/badge/Glama-StockLab%20MCP%20Connector-blue)](https://glama.ai/mcp/connectors/com.gialapchungkhoan.mcp/stock-lab-mcp)
 
 Connect **ChatGPT, Claude, Cursor, Windsurf, and Gemini** directly to real-time Vietnam stock market data (**HOSE, HNX, UPCoM**), financial statements, dividend history, Smart Money Flow, foreign investor activity, and **T+2.5 VSDC-compliant paper trading** via the Model Context Protocol (MCP).
 
