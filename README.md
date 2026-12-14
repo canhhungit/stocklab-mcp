@@ -61,6 +61,13 @@ npx skills add canhhungit/stocklab-mcp
 - Skill definition: [`skills/stocklab-vietnam-stocks/SKILL.md`](./skills/stocklab-vietnam-stocks/SKILL.md)
 - Reference docs: [`vietnam-market-microstructure.md`](./skills/stocklab-vietnam-stocks/references/vietnam-market-microstructure.md) · [`tools-catalog.md`](./skills/stocklab-vietnam-stocks/references/tools-catalog.md)
 
+### Docker
+
+```bash
+docker build -t stocklab-mcp .
+docker run -i --rm -e STOCKLAB_API_KEY="sl_live_YOUR_API_KEY" stocklab-mcp
+```
+
 ---
 
 ## Available Tools (29 Tools)
