@@ -5,7 +5,8 @@
 
 Connect **ChatGPT, Claude, Cursor, Windsurf, and Gemini** directly to real-time Vietnam stock market data (**HOSE, HNX, UPCoM**), financial statements, dividend history, Smart Money Flow, foreign investor activity, and **T+2.5 VSDC-compliant paper trading** via the Model Context Protocol (MCP).
 
-- **Website:** [StockLab — Giả lập chứng khoán Việt Nam](https://gialapchungkhoan.com/)
+- **Website:** [StockLab (GiaLapChungKhoan — Giả lập chứng khoán Việt Nam)](https://gialapchungkhoan.com/)
+- **Facebook Fanpage:** [https://www.facebook.com/stocklab.official](https://www.facebook.com/stocklab.official)
 - **MCP Setup & Docs:** [https://gialapchungkhoan.com/mcp](https://gialapchungkhoan.com/mcp)
 - **Web AI Assistant (No-setup):** [https://gialapchungkhoan.com/ai-chat](https://gialapchungkhoan.com/ai-chat)
 - **T+2.5 Paper Trading Simulator:** [https://gialapchungkhoan.com/portfolio](https://gialapchungkhoan.com/portfolio)
